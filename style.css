@@ -1,0 +1,199 @@
+body{
+    margin: 0 auto;
+    background-color: rgb(209, 209, 209);
+}
+/* Карточки */
+.box1{
+    border: 1px solid black;
+    width: 200;
+    height: 400;
+    display: block;
+    margin: 1 auto;
+}
+.box2{
+    border: 1px solid black;
+    width: 90%;
+    height: 94%;
+    display: block;
+    margin: 4.5%;
+}
+.box2{
+    border: 0px solid black;
+    width: 90%;
+    height: 94%;
+    display: block;
+    margin: 4.5%;
+}
+.boxpng{
+    border: 0px solid black;
+    width: 90%;
+    height: 45%;
+    display: block;
+    margin: 4.5%;
+}
+.boxtxt{
+    border: 0px solid black;
+    width: 85%;
+    height: 5%;
+    display: flex;
+    margin: 0 auto;
+}
+.boxcent{
+    border: 0px solid black;
+    width: 90%;
+    height: 5%;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 40px;
+    align-items: center;
+    justify-content: center;
+
+}
+.boxcol{
+    border: 1px solid black;
+    width: 50%;
+    height: 6%;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+}
+.boxbuy {
+    border: 0px solid black;
+    width: 55%;
+    height: 7%;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: rgb(255, 111, 67);
+    justify-content: center;
+}
+.boxpng img{
+    width: 100%;
+    height: 100%;
+}
+.boxtxt p{
+    font-size: 87% ;
+    font-family: arial;
+    color: rgb(255, 111, 67);
+    font-weight: 800;
+}
+.cent1{
+    text-decoration: line-through;
+    font-family: 20%;
+    font-size: 70%;
+
+}
+.cent2{
+    font-size: 100% ;
+    font-family: arial;
+    color: rgb(0, 0, 0);
+    font-weight: 800; 
+}
+.minus{
+    font-size: 100%;
+    color: rgb(119, 119, 119);
+    font-weight: 600;
+    font-family: arial;
+    margin-right: 30%;
+}
+.col{
+    font-size: 100%;
+    color: rgb(92, 92, 92);
+    font-weight: 600;
+    font-family: arial;
+    text-align: center;
+}
+.plus{
+    font-size: 100%;
+    color: rgb(68, 68, 68);
+    font-family: arial;
+    font-weight: 600;
+    text-align: right;
+    margin-left: 30%;
+}
+.boxbuy img{
+    width: 16;
+    height: 16;
+    margin: auto;
+}
+.buy{
+    font-size: 70%;
+    color: rgb(255, 255, 255);
+    font-family: arial;
+    font-weight: 600;
+    margin: auto;
+
+}
+/* Шапка */
+.header{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(255, 170, 90);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo{
+    font-family: sans-serif;
+    font-size: 80%;
+    margin-right: 35%;
+    color: aliceblue;
+    font-weight: 800;
+}
+.head3{
+    font-family: sans-serif;
+    font-size: 80%;
+    margin-right: 43%;
+    color: aliceblue;
+    font-weight: 800;
+}
+.head2{
+    font-family: sans-serif;
+    font-size: 80%;
+    margin-right: 3%;
+    color: aliceblue;
+    font-weight: 800;
+}
+.head1{
+    font-family: sans-serif;
+    font-size: 80%;
+    margin-right: 3%;
+    color: aliceblue;
+    font-weight: 800;
+}
+.back{
+    width: 70%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    display: block;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+}
+/* Основа*/
+.h1{
+    font-family: sans-serif;
+    font-size: 200%;
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    text-align:center;
+    margin: 0 auto;
+}
+.h2{
+    font-family: sans-serif;
+    font-size: 200%;
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    text-align:center;
+    margin: 0 auto;
+    margin-top: 5%;
+}
+.eda{
+    display: flex;
+    margin: 0 auto;
+    border: 0px solid black;
+    width: 80%;
+    height: 40%;
+    justify-content: center;
+}
